@@ -1,5 +1,7 @@
 **Pucker, B.**, Holtgräwe, D., & Weisshaar, B. (2017). Consideration of non-canonical splice sites improves gene prediction on the Arabidopsis thaliana Niederzenz-1 genome sequence. BMC Research Notes, 10, 667. doi:10.1186/s13104-017-2985-y. [full text](https://bmcresnotes.biomedcentral.com/articles/10.1186/s13104-017-2985-y)
 
+Bielefeld-CeBiTec 2017. Expanding The Genetic Code. 2017. doi:10.13140/RG.2.2.20342.91203. [full text](https://www.researchgate.net/publication/321586905_Expanding_The_Genetic_Code)
+
 Alkhateeb, R., Rückert, C., Rupp, O., **Pucker, B.**, Hublik, G., Wibberg, D., Niehaus, K., Pühler, A., Vorhölter, F.J. (2017). Refined annotation of the complete genome of the phytopathogenic and xanthan producing Xanthomonas campestris pv. campestris strain B100 based on RNA sequence data. Journal of Biotechnology.
 
 **Pucker, B.**, Holtgräwe, D., Rosleff Sörensen, T., Stracke, R., Viehöver, P., and Weisshaar, B. (2016). A de novo Genome Sequence Assembly of the Arabidopsis thaliana Accession Niederzenz-1 Displays Presence/Absence Variation and Strong Synteny. PloS‑ONE 11:e0164321. [full text](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0164321)
