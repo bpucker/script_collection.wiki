@@ -1,3 +1,5 @@
+Haak, M., Vinke, S., Keller, W., Droste, J., Rückert, C., Kalinowski, J., & **Pucker, B.** (2018). High Quality de Novo Transcriptome Assembly of Croton tiglium. Frontiers in Molecular Biosciences, 5, 62. doi:10.3389/fmolb.2018.00062 
+
 **Pucker, B.**, Holtgräwe, D., & Weisshaar, B. (2017). Consideration of non-canonical splice sites improves gene prediction on the Arabidopsis thaliana Niederzenz-1 genome sequence. BMC Research Notes, 10, 667. doi:10.1186/s13104-017-2985-y. [full text](https://bmcresnotes.biomedcentral.com/articles/10.1186/s13104-017-2985-y)
 
 Bielefeld-CeBiTec 2017. Expanding The Genetic Code. 2017. doi:10.13140/RG.2.2.20342.91203. [full text](https://www.researchgate.net/publication/321586905_Expanding_The_Genetic_Code)
